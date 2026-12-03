@@ -1,41 +1,51 @@
-// Smooth scrolling
-const links = document.querySelectorAll('nav a');
+const menuToggle = document.querySelector(".menu-toggle");
+const primaryNavigation = document.querySelector("#primary-navigation");
+const currentYear = document.querySelector("#current-year");
 
-links.forEach(link => {
-  link.addEventListener('click', function(e) {
-    e.preventDefault();
+document.documentElement.classList.add("js-enabled");
 
-    const target = document.querySelector(this.getAttribute('href'));
-
-    target.scrollIntoView({
-      behavior: 'smooth'
-    });
-  });
-});
-
-
-// Enrollment Form
-const enrollForm = document.getElementById('enrollForm');
-
-if(enrollForm){
-  enrollForm.addEventListener('submit', function(e){
-    e.preventDefault();
-
-    window.open(
-      'https://wa.me/2348053366713?text=Hello%20Solphire%20Tech%20Lab%2C%20I%20want%20to%20enroll.',
-      '_blank'
-    );
-  });
+if (currentYear) {
+  currentYear.textContent = String(new Date().getFullYear());
 }
 
+if (menuToggle && primaryNavigation) {
+  const closeMenu = () => {
+    menuToggle.setAttribute("aria-expanded", "false");
+    primaryNavigation.classList.remove("is-open");
+  };
 
-// Navbar shadow on scroll
-window.addEventListener('scroll', () => {
-  const navbar = document.querySelector('.navbar');
+  menuToggle.addEventListener("click", () => {
+    const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+    primaryNavigation.classList.toggle("is-open", !isExpanded);
+  });
 
-  if(window.scrollY > 50){
-    navbar.style.boxShadow = '0 10px 40px rgba(0,0,0,0.4)';
-  } else {
-    navbar.style.boxShadow = 'none';
-  }
-});
+  primaryNavigation.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+      closeMenu();
+      menuToggle.focus();
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      menuToggle.getAttribute("aria-expanded") === "true" &&
+      !primaryNavigation.contains(event.target) &&
+      !menuToggle.contains(event.target)
+    ) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 980) {
+      closeMenu();
+    }
+  });
+}
