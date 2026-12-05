@@ -33,7 +33,7 @@
         <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
           <a href="#learning">Learning</a>
           <a href="#about">About</a>
-          <a href="#work">Our work</a>
+          <a href="#work">Our work &amp; products</a>
           <a href="#services">Services</a>
           <a href="#contact">Contact</a>
           <a class="button button-small button-gold nav-admissions" href="#admissions">Admissions <span aria-hidden="true">↗</span></a>
@@ -111,74 +111,113 @@
       <section class="work section-pad" id="work" aria-labelledby="work-title">
         <div class="container">
           <div class="section-heading work-heading">
-            <p class="section-index">03 <span>/</span> SELECTED WORK</p>
+            <p class="section-index">03 <span>/</span> OUR WORK &amp; PRODUCTS</p>
             <div>
-              <p class="eyebrow">A GROWING BODY OF WORK</p>
-              <h2 id="work-title">Ideas, made tangible.</h2>
+              <p class="eyebrow">OWN PRODUCTS · CLIENT SOLUTIONS · STUDENT WORK</p>
+              <h2 id="work-title">What we build, together.</h2>
             </div>
-            <p class="section-summary">Explore Solphire products, creative practice and student-built work. Faang Studios is not linked because its correct domain remains unconfirmed.</p>
+            <p class="section-summary">Explore products developed by Solphire, verified client work, projects made by our learners and creative explorations. Faang Studios is not linked because its correct domain remains unconfirmed.</p>
           </div>
 
-          <div class="work-group">
-            <div class="work-group-heading"><h3>Solphire products</h3><span>01 / PRODUCTS</span></div>
-            <div class="project-grid">
-              <article class="project-card">
-                <div class="project-art"><img src="assets/projects/solphire-prompt-academy.png" alt="Solphire Prompt Academy live-page preview showing its prompt engineering lessons, Prompt Lab, missions and mentor." width="1920" height="1080" loading="lazy" decoding="async"></div>
-                <div class="project-info"><p class="eyebrow">SOLPHIRE PRODUCT</p><h4>Solphire Prompt Academy</h4><p>A hands-on prompt-engineering course with guided lessons, a Prompt Lab, practical missions and prompt feedback.</p><a class="project-link" href="https://solphire-prompt-academy.lovable.app" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a></div>
-              </article>
-              <article class="project-card">
-                <div class="project-art"><img src="assets/projects/solphire-proofos.png" alt="ProofOS live-page preview introducing a workspace for projects, evidence and capabilities." width="1920" height="1080" loading="lazy" decoding="async"></div>
-                <div class="project-info"><p class="eyebrow">SOLPHIRE PRODUCT</p><h4>Solphire ProofOS</h4><p>A workspace for organizing projects, evidence and capabilities so work can be presented credibly.</p><a class="project-link" href="https://solphireproofos.lovable.app" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a></div>
-              </article>
-              <article class="project-card">
-                <div class="project-art"><img src="assets/projects/solphire-stylehub-live-preview.png" alt="Live project preview showing the Docafits clothing boutique and fashion storefront." width="1920" height="1080" loading="lazy" decoding="async"></div>
-                <div class="project-info"><p class="eyebrow">SOLPHIRE PRODUCT <span class="status-note">LIVE SITE BRAND: DOCAFITS</span></p><h4>Docafits / Solphire StyleHub</h4><p>A curated fashion storefront. The supplied Solphire StyleHub URL currently presents the Docafits brand.</p><a class="project-link" href="https://solphirestylehub.lovable.app" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a></div>
-              </article>
-              <article class="project-card">
-                <div class="project-art"><img src="assets/projects/solphire-academy.png" alt="Solphire Founders Progress live-page preview describing its founder operating system." width="1920" height="1080" loading="lazy" decoding="async"></div>
-                <div class="project-info"><p class="eyebrow">SOLPHIRE PRODUCT</p><h4>Solphire Academy</h4><p>A founder operating system presented with a curriculum, missions, decision journal, projects and competency evidence.</p><a class="project-link" href="https://solphire-academy.lovable.app" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a></div>
-              </article>
-            </div>
+          <div class="work-filters" role="group" aria-label="Filter projects by category">
+            <button class="work-filter" type="button" data-project-filter="all" aria-pressed="true">All</button>
+            <button class="work-filter" type="button" data-project-filter="solphire-products" aria-pressed="false">Solphire Products</button>
+            <button class="work-filter" type="button" data-project-filter="client-work" aria-pressed="false">Client Work</button>
+            <button class="work-filter" type="button" data-project-filter="student-showcase" aria-pressed="false">Student Showcase</button>
+            <button class="work-filter" type="button" data-project-filter="experiments-innovation" aria-pressed="false">Experiments &amp; Innovation</button>
           </div>
 
-          <div class="work-group">
-            <div class="work-group-heading"><h3>Creative projects</h3><span>02 / CREATIVE</span></div>
-            <article class="project-card project-wide">
+          <p class="project-results" id="project-results" aria-live="polite">Showing 9 projects</p>
+
+          <div class="project-grid" id="project-grid">
+            <article class="project-card" data-project-category="solphire-products">
+              <div class="project-art"><img src="assets/projects/solphire-prompt-academy.png" alt="Solphire Prompt Academy live-page preview showing its prompt engineering lessons, Prompt Lab, missions and mentor." width="1920" height="1080" loading="lazy" decoding="async"></div>
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">SOLPHIRE PRODUCT · SOLPHIRE-OWNED</p><span class="project-status">Live</span></div>
+                <h3>Solphire Prompt Academy</h3>
+                <p>A hands-on prompt-engineering course with guided lessons, a Prompt Lab, practical missions and prompt feedback.</p>
+                <a class="project-link" href="https://solphire-prompt-academy.lovable.app" target="_blank" rel="noopener noreferrer">Explore Product <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card" data-project-category="solphire-products">
+              <div class="project-art"><img src="assets/projects/solphire-proofos.png" alt="ProofOS live-page preview introducing a workspace for projects, evidence and capabilities." width="1920" height="1080" loading="lazy" decoding="async"></div>
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">SOLPHIRE PRODUCT · SOLPHIRE-OWNED</p><span class="project-status">Live</span></div>
+                <h3>Solphire ProofOS</h3>
+                <p>A workspace for organizing projects, evidence and capabilities so work can be presented credibly.</p>
+                <a class="project-link" href="https://solphireproofos.lovable.app" target="_blank" rel="noopener noreferrer">Explore Product <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card" data-project-category="solphire-products">
+              <div class="project-art"><img src="assets/projects/solphire-stylehub-live-preview.png" alt="Live project preview showing the Docafits clothing boutique and fashion storefront." width="1920" height="1080" loading="lazy" decoding="async"></div>
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">SOLPHIRE PRODUCT · SOLPHIRE-OWNED <span class="status-note">LIVE SITE BRAND: DOCAFITS</span></p><span class="project-status">Live</span></div>
+                <h3>Docafits / Solphire StyleHub</h3>
+                <p>A curated fashion storefront. The supplied Solphire StyleHub URL currently presents the Docafits brand.</p>
+                <a class="project-link" href="https://solphirestylehub.lovable.app" target="_blank" rel="noopener noreferrer">Explore Product <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card" data-project-category="solphire-products">
+              <div class="project-art"><img src="assets/projects/solphire-academy.png" alt="Solphire Founders Progress live-page preview describing its founder operating system." width="1920" height="1080" loading="lazy" decoding="async"></div>
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">SOLPHIRE PRODUCT · SOLPHIRE-OWNED</p><span class="project-status">Live</span></div>
+                <h3>Solphire Academy</h3>
+                <p>A founder operating system presented with a curriculum, missions, decision journal, projects and competency evidence.</p>
+                <a class="project-link" href="https://solphire-academy.lovable.app" target="_blank" rel="noopener noreferrer">Explore Product <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card project-card-text-only" data-project-category="solphire-products">
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">SOLPHIRE PRODUCT · SOLPHIRE-OWNED</p><span class="project-status">In Development</span></div>
+                <h3>Student Intelligence</h3>
+                <p>A learner profiling and development intelligence platform in development for educational organisations. It is intended to help teams understand individual learners, identify developmental needs, monitor progress and make informed support decisions.</p>
+                <p>Solphire Learner Lens is its practical MVP, originating from an NGO need to collect, organise and profile student information. The accessible implementation supports learner registration, structured assessment, and evidence-based teaching and mentoring reports; the complete multi-school platform is not yet launched.</p>
+                <a class="project-link" href="https://solphire-learner-lens.lovable.app" target="_blank" rel="noopener noreferrer">Explore MVP <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card project-card-text-only" data-project-category="client-work">
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">CLIENT WORK</p><span class="project-status">Client Project</span></div>
+                <h3>MayaTells</h3>
+                <p>A reading experience for comics, flash fiction and stories. Visitors can read each story’s opening; full-story access uses a code sent by email.</p>
+                <a class="project-link" href="https://mayatells.lovable.app" target="_blank" rel="noopener noreferrer">View Project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card project-card-text-only" data-project-category="student-showcase">
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">STUDENT SHOWCASE · STUDENT-BUILT</p><span class="project-status">Student-Built Project</span></div>
+                <h3>Afterschool Bud</h3>
+                <p>At the supplied link, the app is titled Synapse: a step-by-step AI tutor for Nigerian JSS and SSS students, covering Maths, English, Physics, Biology and more.</p>
+                <a class="project-link" href="https://afterschool-bud.lovable.app" target="_blank" rel="noopener noreferrer">View Project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card" data-project-category="student-showcase">
+              <div class="project-art"><img src="assets/projects/ironline-tactical-arena-duel.png" alt="Ironline live-page preview showing a tactical arena duel interface." width="1920" height="1080" loading="lazy" decoding="async"></div>
+              <div class="project-info">
+                <div class="project-meta"><p class="eyebrow">STUDENT SHOWCASE · STUDENT-BUILT</p><span class="project-status">Student-Built Project</span></div>
+                <h3>Ironline — Tactical Arena Duel</h3>
+                <p>Student-built work, not a Solphire-owned product. The supplied URL presents an AI-rival first-person arena game.</p>
+                <a class="project-link" href="https://universe-maker-studio.lovable.app" target="_blank" rel="noopener noreferrer">View Project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="project-card" data-project-category="experiments-innovation">
               <div class="project-art"><img src="assets/projects/haze-yearbuds-live-preview.png" alt="Live page preview branded EarBuds, showing music discovery, an artist feature and a listening player." width="1920" height="1080" loading="lazy" decoding="async"></div>
               <div class="project-info">
-                <p class="eyebrow">CREATIVE PROJECT <span class="status-note">LIVE SITE BRAND: EARBUDS</span></p>
-                <h4>EarBuds / Haze Yearbuds</h4>
+                <div class="project-meta"><p class="eyebrow">EXPERIMENTS &amp; INNOVATION · CREATIVE PROJECT <span class="status-note">LIVE SITE BRAND: EARBUDS</span></p><span class="project-status">Live creative project</span></div>
+                <h3>EarBuds / Haze Yearbuds</h3>
                 <p>The supplied Haze Yearbuds URL presents EarBuds, a music discovery and listening interface with artist and fan areas.</p>
-                <a class="project-link" href="https://hazyearbuds.lovable.app" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>
+                <a class="project-link" href="https://hazyearbuds.lovable.app" target="_blank" rel="noopener noreferrer">View Project <span aria-hidden="true">↗</span></a>
               </div>
             </article>
           </div>
-        </div>
-      </section>
-
-      <section class="showcase section-pad" id="showcase" aria-labelledby="showcase-title">
-        <div class="container showcase-grid">
-          <div class="showcase-heading">
-            <p class="section-index">04 <span>/</span> STUDENT SHOWCASE</p>
-            <p class="eyebrow">MADE BY A LEARNER</p>
-            <h2 id="showcase-title">One arena.<br>One rival.</h2>
-            <p class="body-copy">Student-built work deserves its own spotlight. This project was built by a student from a school where STeL teaches.</p>
-          </div>
-          <article class="student-project">
-            <div class="student-art"><img src="assets/projects/ironline-tactical-arena-duel.png" alt="Ironline live-page preview showing a tactical arena duel interface." width="1920" height="1080" loading="lazy" decoding="async"><span class="student-art-caption">STUDENT<br>PROJECT</span></div>
-            <div class="student-project-info">
-              <div><p class="eyebrow">Student-Built Project</p><h3>Ironline — Tactical Arena Duel</h3></div>
-              <a class="button button-outline" href="https://universe-maker-studio.lovable.app" target="_blank" rel="noopener noreferrer">Visit student project <span aria-hidden="true">↗</span></a>
-            </div>
-            <p class="student-attribution">Student-built work, not a Solphire-owned product. The supplied URL presents an AI-rival first-person arena game.</p>
-          </article>
+          <p class="project-empty" hidden>No projects are currently listed in this category.</p>
         </div>
       </section>
 
       <section class="services section-pad" id="services" aria-labelledby="services-title">
         <div class="container services-grid">
           <div>
-            <p class="section-index">05 <span>/</span> TECHNOLOGY SERVICES</p>
+            <p class="section-index">04 <span>/</span> TECHNOLOGY SERVICES</p>
             <p class="eyebrow">DIGITAL INNOVATION</p>
             <h2 id="services-title">Thoughtful technology.<br>Built for real needs.</h2>
             <p class="body-copy">Solphire Tech Lab brings practical technology and digital innovation into the wider Solphire work. Discuss a website, application, automation or AI project with the team.</p>
@@ -198,7 +237,7 @@
 
       <section class="ecosystem section-pad" id="ecosystem" aria-labelledby="ecosystem-title">
         <div class="container ecosystem-grid">
-          <p class="section-index">06 <span>/</span> THE WIDER WORLD</p>
+          <p class="section-index">05 <span>/</span> THE WIDER WORLD</p>
           <div>
             <p class="eyebrow">ONE PARENT. MANY CREATIVE DIRECTIONS.</p>
             <h2 id="ecosystem-title">Part of something<br>still taking shape.</h2>
@@ -225,7 +264,7 @@
       </section>
       <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
         <div class="container contact-grid">
-          <p class="section-index">07 <span>/</span> CONTACT</p>
+          <p class="section-index">06 <span>/</span> CONTACT</p>
           <div class="contact-intro">
             <p class="eyebrow">START A CONVERSATION</p>
             <h2 id="contact-title">Let’s make the next thing real.</h2>
@@ -261,7 +300,7 @@
           <span>Bwari, Abuja, Nigeria</span>
         </div>
         <nav class="footer-navigation" aria-label="Footer navigation">
-          <a href="#learning">Learning</a><a href="#about">About</a><a href="#work">Our work</a><a href="#services">Services</a><a href="#admissions">Admissions</a>
+          <a href="#learning">Learning</a><a href="#about">About</a><a href="#work">Our work &amp; products</a><a href="#services">Services</a><a href="#admissions">Admissions</a>
         </nav>
       </div>
       <div class="container footer-social">
