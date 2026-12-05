@@ -1040,6 +1040,10 @@ button:focus-visible {
     --section-space: 112px;
   }
 
+  html.menu-open {
+    overflow: hidden;
+  }
+
   .header-inner {
     min-height: 72px;
   }
@@ -1047,7 +1051,7 @@ button:focus-visible {
   .menu-toggle {
     display: none;
     min-width: 80px;
-    min-height: 42px;
+    min-height: 44px;
     align-items: center;
     justify-content: center;
     gap: 11px;
@@ -1100,14 +1104,20 @@ button:focus-visible {
     display: none;
     align-items: stretch;
     gap: 0;
+    max-height: calc(100vh - 74px);
+    max-height: calc(100dvh - 74px);
     padding: 8px var(--gutter) 24px;
     border-bottom: 1px solid var(--color-line);
     background: #111210;
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
   .js-enabled .primary-navigation.is-open {
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
   }
 
   .js-enabled .primary-navigation > a:not(.button) {
@@ -1120,6 +1130,34 @@ button:focus-visible {
   .js-enabled .primary-navigation .nav-admissions {
     align-self: flex-start;
     margin-top: 18px;
+    min-height: 44px;
+  }
+
+  .work-filter,
+  .project-link {
+    min-height: 44px;
+  }
+
+  .work-filter,
+  .social-links a,
+  .footer-social a {
+    min-width: 44px;
+  }
+
+  .hero .text-link,
+  .scroll-cue {
+    min-height: 44px;
+  }
+
+  .footer-navigation a,
+  .footer-contact a,
+  .social-links a,
+  .footer-social a,
+  .footer-bottom a {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
   }
 
   .hero {
@@ -1153,7 +1191,7 @@ button:focus-visible {
   }
 
   .intro-grid {
-    grid-template-columns: 130px minmax(0, 1fr);
+    grid-template-columns: max-content minmax(0, 1fr);
     gap: 35px;
   }
 
@@ -1164,7 +1202,7 @@ button:focus-visible {
   }
 
   .section-heading {
-    grid-template-columns: 130px minmax(0, 1fr);
+    grid-template-columns: max-content minmax(0, 1fr);
     gap: 30px;
   }
 
@@ -1184,7 +1222,7 @@ button:focus-visible {
   }
 
   .ecosystem-grid {
-    grid-template-columns: 130px minmax(0, 1fr);
+    grid-template-columns: max-content minmax(0, 1fr);
     gap: 35px;
   }
 }
@@ -1215,7 +1253,6 @@ button:focus-visible {
 
   .menu-toggle {
     min-width: 74px;
-    min-height: 40px;
   }
 
   .hero {
@@ -1262,10 +1299,6 @@ button:focus-visible {
   .hero .hero-actions {
     align-items: flex-start;
     flex-direction: column;
-  }
-
-  .hero .text-link {
-    min-height: 36px;
   }
 
   .scroll-cue {
@@ -1368,7 +1401,6 @@ button:focus-visible {
   }
 
   .work-filter {
-    min-height: 37px;
     padding-inline: 10px;
     font-size: 9px;
   }

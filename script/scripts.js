@@ -35,15 +35,17 @@ if (projectFilters.length && projectCards.length && projectResults && projectEmp
 }
 
 if (menuToggle && primaryNavigation) {
-  const closeMenu = () => {
-    menuToggle.setAttribute("aria-expanded", "false");
-    primaryNavigation.classList.remove("is-open");
+  const setMenuOpen = (isOpen) => {
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    primaryNavigation.classList.toggle("is-open", isOpen);
+    document.documentElement.classList.toggle("menu-open", isOpen);
   };
+
+  const closeMenu = () => setMenuOpen(false);
 
   menuToggle.addEventListener("click", () => {
     const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
-    menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-    primaryNavigation.classList.toggle("is-open", !isExpanded);
+    setMenuOpen(!isExpanded);
   });
 
   primaryNavigation.addEventListener("click", (event) => {
@@ -60,6 +62,16 @@ if (menuToggle && primaryNavigation) {
   });
 
   document.addEventListener("click", (event) => {
+    if (
+      menuToggle.getAttribute("aria-expanded") === "true" &&
+      !primaryNavigation.contains(event.target) &&
+      !menuToggle.contains(event.target)
+    ) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("focusin", (event) => {
     if (
       menuToggle.getAttribute("aria-expanded") === "true" &&
       !primaryNavigation.contains(event.target) &&
